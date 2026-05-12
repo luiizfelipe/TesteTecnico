@@ -1,0 +1,7 @@
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\bin\Debug\TesteTecnico.exe.config
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\bin\Debug\TesteTecnico.exe
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\bin\Debug\TesteTecnico.pdb
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\obj\Debug\TesteTecnico.csproj.AssemblyReference.cache
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\obj\Debug\TesteTecnico.csproj.CoreCompileInputs.cache
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\obj\Debug\TesteTecnico.exe
+C:\Users\Luiz\source\repos\TesteTecnico\TesteTecnico\obj\Debug\TesteTecnico.pdb
